@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Flux Chat",
+  "description": "A high-performance, aesthetically pleasing real-time chat interface powered by Google's Gemini 2.5 Flash model.",
+  "requestFramePermissions": []
+}
